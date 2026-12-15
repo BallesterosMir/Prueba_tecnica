@@ -12,15 +12,18 @@ Ejecución fallida controlada
 
 Resultado: fallido.
 Rama: evidencia-pipeline-fallo.
-Ejecución: eliminada de GitHub.
-Captura: pipeline-fallido-controlado.png
-Artefacto: ya no está disponible.
+Ejecución: https://github.com/BallesterosMir/Prueba_tecnica/actions/runs/49439871589
+Captura: pipeline-fallido-controlado-2.png
+Artefacto: reportes-playwright-7.
 
 Para comprobar el comportamiento del pipeline se agregó una prueba que falla
-a propósito en una rama separada. No es un defecto de las aplicaciones ni
-forma parte de main. En esa ejecución pasaron las seis pruebas existentes y
-falló únicamente la prueba de control. El pipeline publicó el reporte a pesar
-del fallo, pero dejó de estar disponible al eliminar la ejecución.
+a propósito en una rama separada, que luego se eliminó. No es un defecto de
+las aplicaciones ni forma parte de main. En esa ejecución pasaron las seis
+pruebas existentes y falló únicamente la prueba de control. El pipeline
+publicó el reporte a pesar del fallo.
+
+La captura pipeline-fallido-controlado.png corresponde a una ejecución
+anterior que fue eliminada de GitHub.
 
 Los artefactos de GitHub Actions tienen una retención de 14 días. Las capturas
 se conservan junto a este archivo.
