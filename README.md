@@ -70,6 +70,11 @@ jmeter -n -t performance\carga-reservas.jmx -l "performance\resultados-$fecha.jt
 
 El archivo JTL guarda las muestras y se puede cargar en **Aggregate Report**. Cada ejecución debe usar un archivo nuevo para no mezclar resultados.
 
+## Resultados
+
+- En la última ejecución del pipeline pasaron los cinco casos de interfaz y la prueba de API.
+- La prueba de carga registró 809 solicitudes, un promedio de 306 ms y 0 % de errores. El [resumen de JMeter](documentation/Resultados_JMeter.csv) y las [conclusiones](documentation/conclusiones.docx) contienen el detalle.
+
 ## Integración continua
 
 GitHub Actions ejecuta las pruebas de interfaz y API en cada push y pull request. El reporte se puede descargar desde la pestaña **Actions**, incluso si las pruebas fallan. JMeter se ejecuta por separado para evitar cargas frecuentes sobre el servicio público.
