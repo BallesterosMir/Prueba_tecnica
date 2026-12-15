@@ -1,0 +1,20 @@
+{
+  "name": "prueba-tecnica-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pruebas automatizadas de la prueba técnica QA",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "scripts": {
+    "test:ui": "playwright test --ui",
+    "test:run": "playwright test tests",
+    "test:api": "playwright test tests/api",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

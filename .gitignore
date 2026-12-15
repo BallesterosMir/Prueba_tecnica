@@ -1,0 +1,14 @@
+/node_modules/
+/playwright-report/
+/test-results/
+/jmeter.log
+
+# Credenciales y configuración local
+.env
+.env.*
+!.env.example
+
+# Archivos temporales
+npm-debug.log*
+.DS_Store
+Thumbs.db

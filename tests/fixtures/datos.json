@@ -1,0 +1,10 @@
+{
+  "usuario": "standard_user",
+  "contrasena": "secret_sauce",
+  "contrasenaIncorrecta": "clave_incorrecta",
+  "cliente": {
+    "nombre": "Ana",
+    "apellido": "Perez",
+    "codigoPostal": "110111"
+  }
+}
